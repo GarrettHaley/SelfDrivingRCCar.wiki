@@ -1,4 +1,4 @@
-# Welcome to the Self Driving RC Car Wiki
+# Welcome to the Self Driving RC Car Wiki!
 ## OVERVIEW
 To build a self driving rc car with minimal functionality, using novel deep learning techniques and electronics. The system will involve a raspberry pi, a movidius NCS, a pi camera connected to a arduino controlled DIY RC car. The car will recognize signs and then take actions depending on the sign it comes across. 
 ## GOALS
