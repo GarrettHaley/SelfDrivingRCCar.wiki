@@ -19,4 +19,4 @@ docker run -it -p 8888:8888 -p 6006:6006 -v ~/:/host waleedka/modern-deep-learni
 cd /host
 jupyter notebook --allow-root
 ## Alternatively, combine the previous two steps and start Jupyter Notebook without logging into the container:
-docker run -it -p 8888:8888 -p 6006:6006 -v ~/:/host waleedka/modern-deep-learning jupyter notebook --allow-root /host
+docker run -it -p 8888:8888 -p 6006:6006 -v ~/:/host waleedka/modern-deep-learning jupyter\ notebook --allow-root /host
