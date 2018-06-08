@@ -1,4 +1,4 @@
-# Welcome to the SelfDrivingRCCar wiki!
+# Welcome to the Self Driving RC Car Wiki
 ## OVERVIEW
 To build a self driving rc car with minimal functionality, using novel deep learning techniques and electronics. The system will involve a raspberry pi, a movidius NCS, a pi camera connected to a arduino controlled DIY RC car. The car will recognize signs and then take actions depending on the sign it comes across. 
 ## GOALS
@@ -39,8 +39,8 @@ Test the program
 1. Training the architecture
 
 ## References and Sources
-https://medium.com/deep-learning-turkey/a-brief-guide-to-intel-movidius-neural-compute-stick-with-raspberry-pi-3-f60bf7683d40
-https://makezine.com/projects/build-autonomous-rc-car-raspberry-pi/
-https://www.kaggle.com/c/traffic-sign-recognition/data
+1. https://medium.com/deep-learning-turkey/a-brief-guide-to-intel-movidius-neural-compute-stick-with-raspberry-pi-3-f60bf7683d40
+1. https://makezine.com/projects/build-autonomous-rc-car-raspberry-pi/
+1. https://www.kaggle.com/c/traffic-sign-recognition/data
 
 
