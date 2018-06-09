@@ -43,4 +43,6 @@ Test the program
 1. https://makezine.com/projects/build-autonomous-rc-car-raspberry-pi/
 1. https://www.kaggle.com/c/traffic-sign-recognition/data
 
-
+### IRC Channel:
+https://webchat.freenode.net/
+Channel Name: OSUMLC
